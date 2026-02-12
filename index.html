@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Will you be my Valentine?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card" id="card">
+    <h1 id="title">Queres ser mi San Valentin?</h1>
+
+    <img id="pic" class="pic" src="sad.webp" alt="please" loading="eager" />
+
+    <div class="btn-row" id="btnRow">
+      <button class="btn yes" id="yesBtn">SII</button>
+      <button class="btn no" id="noBtn">noo :C</button>
+    </div>
+
+    <div class="msg-box" id="msgBox" aria-live="polite"></div>
+
+    <img id="kittySticker" class="kitty" src="kitty.png" alt="kitty sticker" />
+
+    <!-- Música -->
+    <audio id="bgMusic" preload="auto" loop>
+      <source src="inicio.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="yesMusic" preload="auto">
+      <source src="yes.mp3" type="audio/mpeg">
+    </audio>
+  </main>
+
+  <script defer src="script.js"></script>
+</body>
+</html>
